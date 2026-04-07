@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output figures (generated, not tracked)
+figures/
+*.svg
+*.png
+*.pdf
+
+# Data files (too large for git)
+*.tsv
+*.csv
