@@ -62,17 +62,17 @@ Input data files (not included) should be accessible at paths configured in
 
 | File | Description |
 |------|-------------|
-| `Marco_Dispersion_df_06052025.tsv` | SGB dispersion statistics |
-| `Marco_processed_mpa_df_RA0.01_Prev5_410SGB_06052025.tsv` | MetaPhlAn abundance table |
-| `Marco_CompleteMetadata.tsv` | Sample metadata |
-| `Marco_AlphaDiverTable_df_06052025.tsv` | Alpha diversity metrics |
-| `Marco_BC_Distance_06052025.tsv` | Bray–Curtis distance matrix |
-| `Combine_CrossCohort_AlphaDiversity_01062025.tsv` | Cross-cohort alpha diversity |
-| `CompleteDataFor_GAM.tsv` | Combined metadata + diet for GAM |
-| `CompleteData_Diversity_GAM.tsv` | Diversity + diet merged for Figure 2G–H |
-| `PCoA_*_result_df.tsv` | Per-cohort PCoA results (4 files) |
+| `dispersion_df.tsv` | SGB dispersion statistics |
+| `merge_metaphlan_tables_sgb_001relab_5prev.tsv` | MetaPhlAn abundance table |
+| `metadata.tsv` | Sample metadata |
+| `AlphaDiver_df.tsv` | Alpha diversity metrics |
+| `bc_distance.tsv` | Bray–Curtis distance matrix |
+| `combine_crossCohort_alpha_diversity.tsv` | Cross-cohort alpha diversity |
+| `gam_data.tsv` | Combined metadata + diet for GAM |
+| `diversity_gam.tsv` | Diversity + diet merged for Figure 2G–H |
+| `pcoa_data` | Per-cohort PCoA results (4 files) |
 | `IQTree_method_28SGB_clustering_summary.tsv` | Strain clustering summary |
-| `SGB*_gene_variants.tsv` | Core gene mutation profiles |
+| `mutation_profiles_persisting_SGBs_typed.tar.xz` | Core gene mutation profiles |
 
 ## Dependencies
 
